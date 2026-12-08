@@ -8,7 +8,7 @@ resolved_links: 1131
 missing_documents: 233
 ambiguous_matches: 78
 external_workbook_dependencies: 0
-internal_worksheet_links_preserved: 38
+internal_worksheet_links_preserved: 34
 destination: spreadsheets/MASTER SPREADSHEET.xlsx
 package: spreadsheets/MASTER SPREADSHEET - Excel Package.zip
 Header-matched pipeline worksheets: 10

@@ -754,30 +754,3 @@ function fnc__specialcol_(values, context) {
 function fnc_project_color(values, context) {
     return false;
 };
-
-
-
-function exp_label_ProgressProject_6_eval_expression(context) {
-    // PROJECT || ' | ' || progress_PERCENT || ' complete | ' || progress_INSTALLED_FT || ' / ' || progress_TOTAL_FT || ' FT'
-
-    var feature = context.feature;
-    
-    if (feature.properties) {
-        return (((((((feature.properties['PROJECT']  + ' | ') + feature.properties['progress_PERCENT'] ) + ' complete | ') + feature.properties['progress_INSTALLED_FT'] ) + ' / ') + feature.properties['progress_TOTAL_FT'] ) + ' FT');
-    } else {
-        return (((((((feature['PROJECT']  + ' | ') + feature['progress_PERCENT'] ) + ' complete | ') + feature['progress_INSTALLED_FT'] ) + ' / ') + feature['progress_TOTAL_FT'] ) + ' FT');
-    }
-}
-
-
-function exp_label_ProgressProject_6_eval_expression(context) {
-    // PROJECT || ' | ' || progress_PERCENT || ' complete | ' || progress_INSTALLED_FT || ' / ' || progress_TOTAL_FT || ' FT'
-
-    var feature = context.feature;
-    
-    if (feature.properties) {
-        return (((((((feature.properties['PROJECT']  + ' | ') + feature.properties['progress_PERCENT'] ) + ' complete | ') + feature.properties['progress_INSTALLED_FT'] ) + ' / ') + feature.properties['progress_TOTAL_FT'] ) + ' FT');
-    } else {
-        return (((((((feature['PROJECT']  + ' | ') + feature['progress_PERCENT'] ) + ' complete | ') + feature['progress_INSTALLED_FT'] ) + ' / ') + feature['progress_TOTAL_FT'] ) + ' FT');
-    }
-}
